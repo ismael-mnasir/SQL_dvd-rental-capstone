@@ -1,4 +1,4 @@
-# DVD Rental Capstone SQL Analysis
+# Video-Rental-Analytics-Databases
 # DVD Rental Store Database Analysis (SQL Capstone)
 
 ## 📌 Project Overview
